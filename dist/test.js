@@ -1,5 +1,5 @@
 "use strict";
 Object.defineProperty(exports, "__esModule", { value: true });
-const name = "apurbo sarker";
-console.log(name);
+let userName = "apurbo sarker";
+// userName=12 this line will give on error because we have declard userName as string type
 //# sourceMappingURL=test.js.map
