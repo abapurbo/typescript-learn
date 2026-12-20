@@ -29,3 +29,8 @@ const user: {
     secondName: "sarker"
 }
 console.log(obj.addbanlance(500))
+const number:number[]=[1,2,3,4,5];
+const result=number.map((value:number):number=>{
+    return value*value;
+})
+console.log(result);
